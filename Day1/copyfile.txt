@@ -1,0 +1,1 @@
+File handling in Python involves interacting with files on a computer's file system, allowing for operations like creating, reading, writing, and deleting files.
